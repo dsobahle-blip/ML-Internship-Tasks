@@ -1,0 +1,30 @@
+# Machine Learning Internship Tasks
+
+This repository contains five completed machine learning projects completed as part of the internship program.
+
+## Tasks
+
+| Task | Title | Notebook |
+|------|-------|----------|
+| 1 | Iris Flower Classification | [Iris_Classification.ipynb](Task1_Iris_Classification/Iris_Classification.ipynb) |
+| 2 | Unemployment Analysis (India + COVID impact) | [Unemployment_Analysis.ipynb](Task2_Unemployment_Analysis/Unemployment_Analysis.ipynb) |
+| 3 | Car Price Prediction | [Car_Price_Prediction.ipynb](Task3_Car_Price_Prediction/Car_Price_Prediction.ipynb) |
+| 4 | Email Spam Detection (NLP) | [Email_Spam_Detection.ipynb](Task4_Email_Spam_Detection/Email_Spam_Detection.ipynb) |
+| 5 | Sales Prediction (Advertising) | [Sales_Prediction.ipynb](Task5_Sales_Prediction/Sales_Prediction.ipynb) |
+
+## Tech Stack
+- Python
+- pandas, numpy
+- scikit-learn
+- matplotlib, seaborn
+- NLTK / TF-IDF (Task 4)
+- Jupyter Notebook
+
+## How to Run
+1. Clone the repository
+2. Open any notebook in Jupyter / VS Code / Google Colab
+3. Run all cells (datasets are either built-in or linked in the notebook)
+
+## Author
+Dumisani Sobahle 
+www.linkedin.com/in/dumisani-sobahle-81aa48144 / dsobahle@gmail.com
